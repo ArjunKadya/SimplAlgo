@@ -1,0 +1,464 @@
+[
+  {
+    "timestamp": "2025-08-25T12:40:01.894283",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 9,
+      "successful_validations": 0,
+      "failed_validations": 9,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-25 12:39:19.807293"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T11:52:22.538586",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 11:52:22.084879"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T11:59:33.076276",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 11:59:32.565863"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T12:09:13.252805",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 12:09:12.767713"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T12:11:29.283187",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 12:11:28.776091"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T12:48:24.089874",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 12:48:23.608320"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T12:56:24.116379",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 12:56:23.509750"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T12:58:12.658257",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 12:58:12.237162"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T12:58:41.126775",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 12:58:40.647766"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T13:04:59.250492",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 13:04:58.816699"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T13:05:28.220968",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 13:05:27.766901"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T13:19:29.007103",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 13:19:28.511168"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T13:23:25.811129",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 13:23:25.362571"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T13:24:43.358610",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 13:24:42.949166"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T13:25:06.151246",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 13:25:05.738786"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T13:25:20.016656",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 13:25:19.611069"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T13:25:42.037080",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 13:25:41.610120"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T13:28:07.921323",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 13:28:07.487384"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T13:29:11.503084",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 13:29:11.081845"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T13:29:48.804675",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 13:29:48.408526"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T13:30:08.359041",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 13:30:07.937858"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  },
+  {
+    "timestamp": "2025-08-26T13:30:39.508325",
+    "status": "expired",
+    "message": "Token expired - profile test failed: Invalid profile response",
+    "error_code": "TOKEN_EXPIRED",
+    "stats": {
+      "total_validations": 1,
+      "successful_validations": 0,
+      "failed_validations": 1,
+      "token_refreshes": 0,
+      "last_refresh": null,
+      "uptime_start": "2025-08-26 13:30:39.052565"
+    },
+    "config": {
+      "check_interval": 30,
+      "notification_channels": [
+        "console",
+        "file"
+      ]
+    }
+  }
+]

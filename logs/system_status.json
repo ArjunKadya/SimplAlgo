@@ -1,0 +1,19 @@
+{
+  "mode": "offline",
+  "timestamp": "2025-08-26T13:30:39.520100",
+  "available_services": [
+    "ML Predictions",
+    "Alpha158 Factors",
+    "Volatility Forecasting",
+    "Market Regime Detection",
+    "Historical Data Analysis",
+    "Backtesting",
+    "Strategy Development"
+  ],
+  "unavailable_services": [
+    "Live Market Data",
+    "Order Placement",
+    "Portfolio Tracking",
+    "Real-time Positions"
+  ]
+}

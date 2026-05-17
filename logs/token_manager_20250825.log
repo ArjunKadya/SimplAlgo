@@ -1,0 +1,265 @@
+2025-08-25 12:20:35,556 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 12:21:18,975 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 12:23:11,925 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 12:23:12,450 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:23:12,590 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:23:12,617 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:23:17,378 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:23:17,673 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:23:42,754 - backend.services.enhanced_token_manager - ERROR - Token validation failed on margins: Invalid margins response
+2025-08-25 12:39:19,807 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 12:39:20,392 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:39:20,396 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:39:20,592 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:39:20,606 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:39:26,954 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:39:27,271 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:39:27,288 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:39:27,321 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:40:01,894 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:40:01,894 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-25 12:40:01,898 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756105801
+2025-08-25 12:40:01,899 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-25 12:40:01,911 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-25 12:40:01,942 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-25 12:40:01,942 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-25 12:40:01,942 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-25 12:40:01,942 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-25 12:40:01,943 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-25 12:40:01,955 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-25 12:40:01,955 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-25 12:40:01,956 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-25 12:40:01,956 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-25 12:40:02,001 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-25 12:40:08,741 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:41:12,495 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:41:23,304 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:41:33,474 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:41:54,419 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:43:02,397 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:43:12,500 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:43:36,298 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:45:27,024 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:45:45,931 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-25 12:45:46,416 - backend.services.enhanced_token_manager - ERROR - Token validation failed on margins: Invalid margins response
+2025-08-25 12:45:54,099 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:45:54,158 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:46:08,844 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:46:39,878 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:52:22,090 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 12:52:22,636 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:52:22,778 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:52:44,005 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-25 12:52:45,645 - backend.services.enhanced_token_manager - ERROR - Token validation failed on margins: Invalid margins response
+2025-08-25 12:52:52,397 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-25 12:52:53,045 - backend.services.enhanced_token_manager - ERROR - Token validation failed on margins: Invalid margins response
+2025-08-25 12:52:53,818 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:52:54,174 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:52:54,216 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:52:54,558 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:54:12,343 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:54:12,357 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:54:12,480 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:54:12,513 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:54:24,775 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:54:24,781 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:54:24,783 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 12:54:24,800 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:07:12,389 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 13:07:12,892 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:07:12,907 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:07:13,214 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:07:13,328 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:08:57,215 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:08:57,366 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:08:57,432 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:08:57,471 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:08:57,520 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:08:57,526 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:10:42,109 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:10:42,129 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:10:42,215 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:10:42,223 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:10:43,870 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:10:43,872 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:10:44,192 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:10:44,196 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:10:44,238 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:10:44,531 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:10:44,592 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:10:44,615 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:11:35,500 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:11:35,772 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:11:35,806 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:12:05,612 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-25 13:12:06,042 - backend.services.enhanced_token_manager - ERROR - Token validation failed on margins: Invalid margins response
+2025-08-25 13:16:21,232 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 13:16:21,732 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:16:21,747 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:16:22,698 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:16:22,716 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:16:23,077 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:16:23,085 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:16:23,263 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:16:23,269 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:18:55,004 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 13:18:55,465 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:18:55,482 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:18:55,717 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:18:55,727 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:18:58,455 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:18:58,778 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:18:58,780 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:18:58,836 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:42:19,768 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 13:42:20,335 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:42:20,340 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:42:20,618 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:42:20,631 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:42:21,915 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:42:22,245 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:42:22,249 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:42:22,255 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:45:56,248 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 13:45:56,765 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:45:56,802 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:45:58,476 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:45:58,481 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:45:59,900 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:45:59,903 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:46:00,259 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:46:00,262 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:50:27,558 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 13:50:27,997 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:50:28,006 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:50:28,034 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:50:28,220 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:50:28,250 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:50:28,253 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:50:28,376 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:50:28,383 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:53:16,425 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 13:53:16,857 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:53:16,881 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:53:17,277 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:53:17,282 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:53:26,821 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:53:26,968 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:53:27,101 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:53:27,145 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:53:27,157 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:53:27,208 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:53:27,363 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:53:56,711 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-25 13:53:57,110 - backend.services.enhanced_token_manager - ERROR - Token validation failed on margins: Invalid margins response
+2025-08-25 13:54:42,291 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 13:54:42,853 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:54:42,917 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:54:42,979 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:54:43,326 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:54:44,579 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:54:44,874 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:54:44,878 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:54:44,901 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:56:06,346 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:56:06,602 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:56:06,651 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:56:06,653 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:56:06,669 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:56:06,674 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:56:06,755 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 13:56:06,979 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 14:57:49,711 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 14:57:50,199 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 14:57:50,204 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 14:57:50,205 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 14:57:50,213 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 14:57:53,372 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 14:57:53,670 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 14:57:53,671 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 14:57:53,698 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:04,081 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 15:03:04,560 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:04,564 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:05,543 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:05,555 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:05,980 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:06,044 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:06,343 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:06,523 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:33,777 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:33,794 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:34,068 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:34,118 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:34,121 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:34,157 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:34,161 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:03:34,165 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:04:38,796 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:04:38,804 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:04:39,079 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:04:39,081 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:04:39,083 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:04:39,102 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:04:39,166 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:04:39,187 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:06:53,962 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:06:54,236 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:06:54,273 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:06:54,306 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:06:54,313 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:06:54,332 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:06:54,355 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:06:54,620 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:07:50,550 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:07:50,710 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:07:50,805 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:07:50,852 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:07:50,877 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:07:50,879 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:07:50,928 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:07:51,136 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:08:11,564 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:08:11,565 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:08:11,756 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:08:11,790 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:08:11,821 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:08:11,824 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:08:11,946 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:08:11,950 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:08:18,651 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:09:03,736 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:09:27,258 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:09:27,262 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:09:27,546 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:09:27,578 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:09:27,594 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:09:27,622 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:09:27,658 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:09:27,661 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:13:17,748 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 15:13:18,205 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:20:59,650 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 15:21:00,178 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:21:00,193 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:21:00,195 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:21:00,214 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:21:12,534 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:21:12,538 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:21:12,539 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 15:21:12,563 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 16:24:09,079 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 16:24:10,208 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 16:24:10,219 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 16:24:10,312 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 16:24:10,319 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 16:24:46,927 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 16:24:47,231 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 16:24:47,242 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 16:25:17,105 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-25 16:25:17,573 - backend.services.enhanced_token_manager - ERROR - Token validation failed on margins: Invalid margins response
+2025-08-25 18:12:05,313 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-25 18:12:05,808 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 18:12:05,817 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 18:12:05,820 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-25 18:12:05,822 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response

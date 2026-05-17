@@ -1,0 +1,194 @@
+# NIFTY/BANKNIFTY Index F&O Trading Platform Dependencies
+# Optimized for React Frontend (No Streamlit needed)
+
+# ============================================
+# CORE WEB FRAMEWORK (for React API backend)
+# ============================================
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# ============================================
+# TRADING INTEGRATION
+# ============================================
+kiteconnect>=4.1.0
+
+# ============================================
+# DATA ANALYSIS & QUANTITATIVE FINANCE
+# ============================================
+# Core data libraries (compatible versions)
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Machine Learning for trading signals
+scikit-learn>=1.3.0
+xgboost>=1.7.0
+
+# Statistical analysis for quantitative strategies
+statsmodels>=0.14.0
+
+# Technical analysis
+ta>=0.10.0
+
+# ============================================
+# DATABASE & STORAGE
+# ============================================
+sqlalchemy>=2.0.0
+duckdb>=0.9.0
+# sqlite3 is built into Python
+
+# ============================================
+# ASYNC & NETWORKING (for React WebSocket API)
+# ============================================
+aiofiles>=23.0.0
+aiohttp>=3.8.0
+httpx>=0.25.0
+requests>=2.31.0
+websockets>=12.0
+
+# ============================================
+# VISUALIZATION (for API data, not frontend)
+# ============================================
+matplotlib>=3.8.0
+plotly>=5.17.0  # For API chart data
+
+# ============================================
+# UTILITIES
+# ============================================
+python-dotenv>=1.0.0
+python-dateutil>=2.8.2
+pytz>=2023.3
+pyyaml>=6.0.0
+certifi>=2023.0.0  # For secure SSL contexts
+
+# ============================================
+# DEVELOPMENT & TESTING
+# ============================================
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+black>=23.11.0
+
+# ============================================
+# QUANTITATIVE FINANCE SPECIFIC
+# ============================================
+# Portfolio optimization for position sizing
+pyportfolioopt>=1.5.5
+
+# Risk metrics calculation
+empyrical>=0.5.5
+
+# NSE India specific data
+nsepy>=0.8
+
+# Options pricing models
+mibian>=0.1.3
+
+# ============================================
+# PERFORMANCE & MONITORING
+# ============================================
+psutil>=5.9.0  # System monitoring
+rich>=13.7.0   # Better terminal output
+tqdm>=4.66.0   # Progress bars
+websockets==12.0
+python-socketio==5.10.0
+
+# Data visualization
+matplotlib==3.8.2
+plotly==5.17.0
+seaborn==0.13.0
+
+# JSON handling
+orjson==3.9.10
+
+# Environment variables
+python-dotenv==1.0.0
+
+# Logging and monitoring
+structlog==23.2.0
+loguru==0.7.2
+
+# Performance optimization
+numba==0.58.1  # JIT compilation
+cython==3.0.5
+
+# Memory profiling
+memory-profiler==0.61.0
+psutil==5.9.6
+
+# Configuration management
+pyyaml==6.0.1
+toml==0.10.2
+
+# Security
+cryptography==41.0.8
+passlib[bcrypt]==1.7.4
+
+# Rate limiting
+slowapi==0.1.9
+
+# Caching (optional)
+redis==5.0.1
+
+# Jupyter notebook support
+jupyter==1.0.0
+ipykernel==6.26.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-cov==4.1.0
+
+# Code quality
+black==23.11.0
+isort==5.12.0
+flake8==6.1.0
+mypy==1.7.1
+
+# API documentation
+sphinx==7.2.6
+
+# Development tools
+pre-commit==3.6.0
+
+# Quantitative Finance Specific
+pyportfolioopt==1.5.5  # Portfolio optimization
+empyrical==0.5.5  # Risk metrics
+zipline-reloaded==3.0.3  # Backtesting framework
+backtrader==1.9.78.123  # Alternative backtesting
+
+# Alternative data sources
+yfinance==0.2.22  # Yahoo Finance data
+alpha-vantage==2.3.1  # Alpha Vantage API
+
+# Risk management
+riskfolio-lib==4.3.0  # Portfolio risk management
+
+# Additional Quantitative Libraries
+lightgbm==4.1.0  # Gradient boosting
+catboost==1.2.2  # Gradient boosting
+nsepy==0.8  # NSE India specific data
+fredapi==0.5.0  # Economic indicators
+bt==0.2.9  # Backtesting library
+
+# Time series analysis
+fbprophet==0.7.1  # Time series forecasting
+seasonal-decompose==0.1.0  # Seasonal decomposition
+
+# Options pricing models
+mibian==0.1.3  # Black-Scholes and Greeks
+py_vollib==1.0.1  # Volatility library
+
+# Performance monitoring
+prometheus-client==0.19.0  # Metrics
+rich==13.7.0  # Better terminal output
+tqdm==4.66.1  # Progress bars
+
+# Additional utilities
+click==8.1.7  # CLI interface
+msgpack==1.0.7  # Fast serialization
+websocket-client==1.6.4  # WebSocket client
+
+# Database migrations
+alembic==1.12.1  # SQLAlchemy migrations

@@ -1,0 +1,17 @@
+{
+    "python.defaultInterpreterPath": "./algo/Scripts/python.exe",
+    "python.terminal.activateEnvironment": false,
+    "python.venvPath": "./algo",
+    "terminal.integrated.env.windows": {
+        "VIRTUAL_ENV": "${workspaceFolder}\\algo",
+        "PATH": "${workspaceFolder}\\algo\\Scripts;${env:PATH}"
+    },
+    "terminal.integrated.shellArgs.windows": [
+        "--rcfile",
+        "${workspaceFolder}/.bashrc",
+        "-i"
+    ],
+    "terminal.integrated.cwd": "${workspaceFolder}",
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
+    "terminal.integrated.inheritEnv": false
+}

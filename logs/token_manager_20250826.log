@@ -1,0 +1,860 @@
+2025-08-26 10:59:36,578 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 10:59:37,710 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 10:59:37,742 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 10:59:38,104 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 10:59:38,123 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:01:48,673 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:01:48,676 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:01:48,910 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:01:48,941 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:01:56,142 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:01:56,451 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:01:56,462 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:02:17,377 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-26 11:02:18,282 - backend.services.enhanced_token_manager - ERROR - Token validation failed on margins: Invalid margins response
+2025-08-26 11:04:33,116 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-26 11:05:03,402 - backend.services.enhanced_token_manager - WARNING - WARNING: margins test failed (non-auth): 
+2025-08-26 11:05:24,725 - backend.services.enhanced_token_manager - WARNING - WARNING: positions test failed (non-auth): 
+2025-08-26 11:11:10,637 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 11:11:11,278 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:11:11,282 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:11:11,282 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:11:11,283 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:11:11,304 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:11:11,419 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:11:11,679 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:11:11,681 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:11:11,694 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:11:11,697 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:11:11,804 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:11:11,996 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:12:53,340 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-26 11:13:17,854 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-26 11:18:27,177 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 11:18:27,650 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:18:27,665 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:18:27,667 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:18:27,696 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:18:28,526 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:18:28,532 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:18:28,535 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:18:28,548 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:27:30,301 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 11:27:30,862 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:27:30,876 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:27:31,044 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:27:31,073 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:27:32,111 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:27:32,413 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:27:32,418 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:27:32,764 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:29:22,089 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-26 11:35:01,696 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 11:35:02,184 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:35:02,191 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:35:02,201 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:35:03,468 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:35:03,472 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:35:03,477 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:35:04,112 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:36:10,473 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-26 11:36:11,031 - backend.services.enhanced_token_manager - ERROR - Token validation failed on margins: Invalid margins response
+2025-08-26 11:36:11,203 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:36:11,203 - backend.services.enhanced_token_manager - INFO - Token refresh successful
+2025-08-26 11:36:11,203 - backend.services.enhanced_token_manager - INFO - Switching to online mode...
+2025-08-26 11:36:11,204 - backend.services.enhanced_token_manager - INFO - All services are now available
+2025-08-26 11:36:18,315 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:36:18,316 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:36:18,629 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:36:18,683 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:45:20,778 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 11:45:20,840 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:45:21,182 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:45:21,223 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:45:21,328 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:45:21,353 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:45:21,520 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:45:21,559 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:45:42,153 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-26 11:45:42,209 - backend.services.enhanced_token_manager - ERROR - Token validation failed on margins: Invalid margins response
+2025-08-26 11:52:22,085 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 11:52:22,538 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:52:22,539 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 11:52:22,542 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756189342
+2025-08-26 11:52:22,543 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 11:52:22,583 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 11:52:22,629 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 11:52:22,629 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 11:52:22,629 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 11:52:22,630 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 11:52:22,630 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 11:52:22,663 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 11:52:22,664 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 11:52:22,664 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 11:52:22,664 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 11:52:22,723 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 11:57:01,586 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:57:01,987 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:57:02,014 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:57:02,398 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:57:02,971 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:57:03,218 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:57:03,969 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:58:10,047 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-26 11:58:52,314 - backend.services.enhanced_token_manager - WARNING - WARNING: margins test failed (non-auth): 
+2025-08-26 11:58:52,316 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-26 11:58:52,739 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:59:13,649 - backend.services.enhanced_token_manager - WARNING - WARNING: margins test failed (non-auth): 
+2025-08-26 11:59:14,232 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:59:14,232 - backend.services.enhanced_token_manager - INFO - Token refresh successful
+2025-08-26 11:59:14,233 - backend.services.enhanced_token_manager - INFO - Switching to online mode...
+2025-08-26 11:59:14,234 - backend.services.enhanced_token_manager - INFO - All services are now available
+2025-08-26 11:59:18,437 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:59:18,830 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:59:18,853 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:59:18,863 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:59:18,890 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:59:19,050 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:59:19,349 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:59:19,444 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 11:59:32,566 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 11:59:33,076 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 11:59:33,077 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 11:59:33,078 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756189773
+2025-08-26 11:59:33,078 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 11:59:33,104 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 11:59:33,115 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 11:59:33,116 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 11:59:33,116 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 11:59:33,116 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 11:59:33,116 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 11:59:33,127 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 11:59:33,127 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 11:59:33,127 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 11:59:33,127 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 11:59:33,171 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 12:09:12,768 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 12:09:13,252 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:09:13,253 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 12:09:13,255 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756190353
+2025-08-26 12:09:13,255 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 12:09:13,273 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:09:13,282 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 12:09:13,282 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 12:09:13,282 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 12:09:13,282 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 12:09:13,283 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:09:13,283 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 12:09:13,283 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 12:09:13,283 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 12:09:13,283 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 12:09:13,284 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:09:13,326 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 12:09:13,343 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 12:09:13,343 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 12:09:13,344 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 12:09:13,344 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 12:09:13,344 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 12:09:13,345 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 12:09:13,345 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 12:09:13,346 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 12:09:13,346 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 12:09:13,346 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 12:09:13,347 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 12:09:13,347 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 12:09:13,347 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 12:11:28,776 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 12:11:29,283 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:11:29,284 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 12:11:29,286 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756190489
+2025-08-26 12:11:29,286 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 12:11:29,287 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 12:11:29,287 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:11:29,287 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 12:11:29,287 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 12:11:29,288 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 12:11:29,288 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 12:11:29,288 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 12:11:29,288 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:11:29,289 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 12:11:29,289 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 12:11:29,289 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 12:11:29,289 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 12:11:29,290 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:11:29,290 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 12:11:29,290 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 12:11:29
+2025-08-26 12:11:29,291 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756190489
+2025-08-26 12:11:29,291 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 12:11:29,294 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 12:11:29,295 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 12:11:29,296 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 12:11:29,297 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 12:11:29,297 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 12:11:29,298 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 12:11:29,298 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 12:11:29,298 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 12:11:29,299 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 12:11:29,299 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 12:11:29,299 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 12:11:29,300 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 12:11:29,300 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 12:11:29,300 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 12:11:59,565 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:11:59,589 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:11:59,903 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:11:59,937 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:12:22,681 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:12:22,684 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:12:22,722 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:12:22,724 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:13:35,219 - backend.services.enhanced_token_manager - INFO - Force refreshing token...
+2025-08-26 12:13:35,220 - backend.services.enhanced_token_manager - INFO - + Access token updated in .env file
+2025-08-26 12:14:18,168 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-26 12:14:18,769 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:18,769 - backend.services.enhanced_token_manager - INFO - Token refresh successful
+2025-08-26 12:14:18,770 - backend.services.enhanced_token_manager - INFO - Switching to online mode...
+2025-08-26 12:14:18,771 - backend.services.enhanced_token_manager - INFO - All services are now available
+2025-08-26 12:14:18,772 - backend.services.enhanced_token_manager - INFO - + Token is now valid - market data services can be restarted manually if needed
+2025-08-26 12:14:18,778 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:18,783 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:18,794 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:18,813 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:18,822 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:18,846 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:18,849 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:18,878 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:19,282 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:19,440 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:19,510 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:19,561 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:19,564 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:19,587 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:19,789 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:20,017 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:14:20,027 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:45:54,007 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:46:03,980 - backend.services.enhanced_token_manager - INFO - Token validation successful
+2025-08-26 12:48:23,608 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 12:48:24,089 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:48:24,090 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 12:48:24,092 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756192704
+2025-08-26 12:48:24,093 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 12:48:24,093 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 12:48:24,093 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:48:24,094 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 12:48:24,094 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 12:48:24,094 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 12:48:24,094 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 12:48:24,095 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 12:48:24,095 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:48:24,095 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 12:48:24,095 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 12:48:24,096 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 12:48:24,096 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 12:48:24,097 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:48:24,097 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 12:48:24,097 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 12:48:24
+2025-08-26 12:48:24,097 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756192704
+2025-08-26 12:48:24,098 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 12:48:24,100 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 12:48:24,101 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 12:48:24,101 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 12:48:24,102 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 12:48:24,102 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 12:48:24,102 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 12:48:24,102 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 12:48:24,103 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 12:48:24,103 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 12:48:24,103 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 12:48:24,103 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 12:48:24,104 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 12:48:24,104 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 12:48:24,104 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 12:49:09,342 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 12:49:18,692 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 12:56:23,510 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 12:56:24,116 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:56:24,117 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 12:56:24,119 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756193184
+2025-08-26 12:56:24,119 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 12:56:24,120 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 12:56:24,120 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:56:24,121 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 12:56:24,121 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 12:56:24,121 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 12:56:24,122 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 12:56:24,122 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 12:56:24,122 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:56:24,123 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 12:56:24,123 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 12:56:24,123 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 12:56:24,124 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 12:56:24,124 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:56:24,124 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 12:56:24,124 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 12:56:24
+2025-08-26 12:56:24,124 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756193184
+2025-08-26 12:56:24,125 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 12:56:24,127 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 12:56:24,129 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 12:56:24,129 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 12:56:24,129 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 12:56:24,129 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 12:56:24,130 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 12:56:24,130 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 12:56:24,130 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 12:56:24,130 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 12:56:24,131 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 12:56:24,131 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 12:56:24,131 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 12:56:24,131 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 12:56:24,132 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 12:56:33,590 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:56:33,624 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:57:03,765 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-26 12:57:03,795 - backend.services.enhanced_token_manager - WARNING - WARNING: profile test failed (non-auth): 
+2025-08-26 12:57:04,229 - backend.services.enhanced_token_manager - ERROR - Token validation failed on margins: Invalid margins response
+2025-08-26 12:57:04,258 - backend.services.enhanced_token_manager - ERROR - Token validation failed on margins: Invalid margins response
+2025-08-26 12:58:12,237 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 12:58:12,658 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:58:12,659 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 12:58:12,661 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756193292
+2025-08-26 12:58:12,661 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 12:58:12,661 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 12:58:12,662 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:58:12,662 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 12:58:12,662 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 12:58:12,662 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 12:58:12,663 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 12:58:12,663 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 12:58:12,663 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:58:12,663 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 12:58:12,663 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 12:58:12,664 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 12:58:12,664 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 12:58:12,664 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:58:12,665 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 12:58:12,665 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 12:58:12
+2025-08-26 12:58:12,666 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756193292
+2025-08-26 12:58:12,666 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 12:58:12,668 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 12:58:12,669 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 12:58:12,669 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 12:58:12,670 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 12:58:12,670 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 12:58:12,670 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 12:58:12,670 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 12:58:12,670 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 12:58:12,671 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 12:58:12,671 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 12:58:12,671 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 12:58:12,671 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 12:58:12,672 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 12:58:12,672 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 12:58:40,648 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 12:58:41,126 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 12:58:41,128 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 12:58:41,132 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756193321
+2025-08-26 12:58:41,138 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 12:58:41,138 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 12:58:41,139 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:58:41,139 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 12:58:41,139 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 12:58:41,139 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 12:58:41,139 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 12:58:41,140 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 12:58:41,140 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:58:41,140 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 12:58:41,141 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 12:58:41,141 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 12:58:41,142 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 12:58:41,142 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 12:58:41,142 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 12:58:41,142 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 12:58:41
+2025-08-26 12:58:41,143 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756193321
+2025-08-26 12:58:41,143 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 12:58:41,152 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 12:58:41,153 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 12:58:41,154 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 12:58:41,154 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 12:58:41,154 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 12:58:41,155 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 12:58:41,155 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 12:58:41,155 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 12:58:41,156 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 12:58:41,156 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 12:58:41,156 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 12:58:41,156 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 12:58:41,156 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 12:58:41,157 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 13:04:58,817 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:04:59,250 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 13:04:59,251 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 13:04:59,253 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756193699
+2025-08-26 13:04:59,253 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:04:59,254 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 13:04:59,254 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:04:59,254 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 13:04:59,254 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 13:04:59,255 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 13:04:59,255 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 13:04:59,255 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 13:04:59,255 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:04:59,256 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 13:04:59,256 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 13:04:59,256 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 13:04:59,256 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 13:04:59,257 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:04:59,257 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 13:04:59,257 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 13:04:59
+2025-08-26 13:04:59,258 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756193699
+2025-08-26 13:04:59,258 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:04:59,262 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 13:04:59,264 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 13:04:59,266 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 13:04:59,267 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 13:04:59,267 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 13:04:59,267 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 13:04:59,268 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 13:04:59,268 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 13:04:59,268 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 13:04:59,269 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 13:04:59,269 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 13:04:59,269 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 13:04:59,270 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 13:04:59,270 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 13:05:27,767 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:05:28,220 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 13:05:28,221 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 13:05:28,223 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756193728
+2025-08-26 13:05:28,224 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:05:28,224 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 13:05:28,224 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:05:28,225 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 13:05:28,225 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 13:05:28,225 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 13:05:28,225 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 13:05:28,226 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 13:05:28,226 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:05:28,226 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 13:05:28,226 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 13:05:28,227 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 13:05:28,227 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 13:05:28,228 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:05:28,228 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 13:05:28,228 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 13:05:28
+2025-08-26 13:05:28,228 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756193728
+2025-08-26 13:05:28,229 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:05:28,232 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 13:05:28,233 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 13:05:28,233 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 13:05:28,234 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 13:05:28,234 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 13:05:28,234 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 13:05:28,234 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 13:05:28,234 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 13:05:28,235 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 13:05:28,235 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 13:05:28,235 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 13:05:28,235 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 13:05:28,236 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 13:05:28,236 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 13:19:28,511 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:19:29,007 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 13:19:29,007 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 13:19:29,009 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756194569
+2025-08-26 13:19:29,009 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:19:29,009 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 13:19:29,009 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:19:29,009 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 13:19:29,009 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 13:19:29,010 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 13:19:29,010 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 13:19:29,010 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 13:19:29,010 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:19:29,010 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 13:19:29,010 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 13:19:29,010 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 13:19:29,010 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 13:19:29,011 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:19:29,011 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 13:19:29,011 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 13:19:29
+2025-08-26 13:19:29,011 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756194569
+2025-08-26 13:19:29,011 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:19:29,014 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 13:19:29,016 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 13:19:29,016 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 13:19:29,016 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 13:19:29,016 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 13:19:29,017 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 13:19:29,017 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 13:19:29,017 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 13:19:29,017 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 13:19:29,017 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 13:19:29,018 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 13:19:29,018 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 13:19:29,018 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 13:19:29,018 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 13:23:16,781 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:23:25,362 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:23:25,811 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 13:23:25,812 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 13:23:25,814 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756194805
+2025-08-26 13:23:25,814 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:23:25,814 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 13:23:25,815 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:23:25,815 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 13:23:25,815 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 13:23:25,816 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 13:23:25,816 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 13:23:25,816 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 13:23:25,816 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:23:25,816 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 13:23:25,817 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 13:23:25,817 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 13:23:25,817 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 13:23:25,817 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:23:25,818 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 13:23:25,818 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 13:23:25
+2025-08-26 13:23:25,818 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756194805
+2025-08-26 13:23:25,818 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:23:25,821 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 13:23:25,821 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 13:23:25,822 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 13:23:25,822 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 13:23:25,822 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 13:23:25,822 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 13:23:25,822 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 13:23:25,823 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 13:23:25,823 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 13:23:25,823 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 13:23:25,823 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 13:23:25,823 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 13:23:25,823 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 13:23:25,824 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 13:24:42,949 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:24:43,358 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 13:24:43,359 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 13:24:43,361 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756194883
+2025-08-26 13:24:43,362 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:24:43,362 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 13:24:43,362 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:24:43,362 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 13:24:43,363 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 13:24:43,363 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 13:24:43,364 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 13:24:43,364 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 13:24:43,364 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:24:43,364 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 13:24:43,364 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 13:24:43,365 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 13:24:43,365 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 13:24:43,365 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:24:43,366 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 13:24:43,366 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 13:24:43
+2025-08-26 13:24:43,366 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756194883
+2025-08-26 13:24:43,366 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:24:43,368 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 13:24:43,369 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 13:24:43,370 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 13:24:43,370 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 13:24:43,370 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 13:24:43,370 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 13:24:43,370 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 13:24:43,371 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 13:24:43,371 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 13:24:43,371 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 13:24:43,371 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 13:24:43,372 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 13:24:43,372 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 13:24:43,372 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 13:25:05,739 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:25:06,151 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 13:25:06,152 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 13:25:06,156 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756194906
+2025-08-26 13:25:06,156 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:25:06,156 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 13:25:06,156 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:25:06,157 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 13:25:06,157 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 13:25:06,158 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 13:25:06,158 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 13:25:06,159 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 13:25:06,159 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:25:06,160 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 13:25:06,160 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 13:25:06,160 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 13:25:06,160 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 13:25:06,161 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:25:06,161 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 13:25:06,161 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 13:25:06
+2025-08-26 13:25:06,162 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756194906
+2025-08-26 13:25:06,162 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:25:06,166 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 13:25:06,167 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 13:25:06,168 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 13:25:06,168 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 13:25:06,168 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 13:25:06,169 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 13:25:06,169 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 13:25:06,169 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 13:25:06,169 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 13:25:06,169 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 13:25:06,169 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 13:25:06,170 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 13:25:06,170 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 13:25:06,171 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 13:25:19,611 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:25:20,016 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 13:25:20,017 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 13:25:20,020 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756194920
+2025-08-26 13:25:20,021 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:25:20,021 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 13:25:20,021 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:25:20,022 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 13:25:20,022 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 13:25:20,022 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 13:25:20,022 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 13:25:20,023 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 13:25:20,023 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:25:20,023 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 13:25:20,024 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 13:25:20,024 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 13:25:20,024 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 13:25:20,025 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:25:20,025 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 13:25:20,025 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 13:25:20
+2025-08-26 13:25:20,026 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756194920
+2025-08-26 13:25:20,026 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:25:20,029 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 13:25:20,030 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 13:25:20,030 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 13:25:20,030 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 13:25:20,031 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 13:25:20,031 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 13:25:20,031 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 13:25:20,031 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 13:25:20,032 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 13:25:20,032 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 13:25:20,033 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 13:25:20,033 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 13:25:20,033 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 13:25:20,033 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 13:25:32,655 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:25:41,610 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:25:42,037 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 13:25:42,038 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 13:25:42,040 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756194942
+2025-08-26 13:25:42,041 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:25:42,041 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 13:25:42,041 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:25:42,042 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 13:25:42,042 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 13:25:42,042 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 13:25:42,042 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 13:25:42,042 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 13:25:42,043 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:25:42,043 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 13:25:42,043 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 13:25:42,043 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 13:25:42,044 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 13:25:42,044 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:25:42,044 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 13:25:42,044 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 13:25:42
+2025-08-26 13:25:42,045 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756194942
+2025-08-26 13:25:42,045 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:25:42,049 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 13:25:42,050 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 13:25:42,050 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 13:25:42,050 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 13:25:42,051 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 13:25:42,051 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 13:25:42,051 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 13:25:42,052 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 13:25:42,052 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 13:25:42,052 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 13:25:42,053 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 13:25:42,053 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 13:25:42,053 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 13:25:42,053 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 13:27:59,579 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:28:07,487 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:28:07,921 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 13:28:07,922 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 13:28:07,924 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756195087
+2025-08-26 13:28:07,924 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:28:07,925 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 13:28:07,925 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:28:07,926 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 13:28:07,926 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 13:28:07,926 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 13:28:07,926 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 13:28:07,927 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 13:28:07,927 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:28:07,927 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 13:28:07,927 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 13:28:07,928 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 13:28:07,928 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 13:28:07,928 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:28:07,928 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 13:28:07,929 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 13:28:07
+2025-08-26 13:28:07,929 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756195087
+2025-08-26 13:28:07,929 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:28:07,932 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 13:28:07,933 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 13:28:07,933 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 13:28:07,933 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 13:28:07,934 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 13:28:07,934 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 13:28:07,934 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 13:28:07,935 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 13:28:07,935 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 13:28:07,935 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 13:28:07,935 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 13:28:07,936 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 13:28:07,936 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 13:28:07,936 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 13:29:11,082 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:29:11,503 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 13:29:11,504 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 13:29:11,506 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756195151
+2025-08-26 13:29:11,507 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:29:11,507 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 13:29:11,508 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:29:11,508 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 13:29:11,508 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 13:29:11,509 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 13:29:11,509 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 13:29:11,509 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 13:29:11,509 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:29:11,510 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 13:29:11,510 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 13:29:11,510 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 13:29:11,511 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 13:29:11,511 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:29:11,511 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 13:29:11,511 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 13:29:11
+2025-08-26 13:29:11,512 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756195151
+2025-08-26 13:29:11,512 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:29:11,515 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 13:29:11,516 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 13:29:11,516 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 13:29:11,517 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 13:29:11,517 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 13:29:11,517 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 13:29:11,517 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 13:29:11,518 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 13:29:11,518 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 13:29:11,518 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 13:29:11,518 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 13:29:11,519 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 13:29:11,519 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 13:29:11,519 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 13:29:48,409 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:29:48,804 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 13:29:48,805 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 13:29:48,808 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756195188
+2025-08-26 13:29:48,808 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:29:48,808 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 13:29:48,809 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:29:48,809 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 13:29:48,809 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 13:29:48,809 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 13:29:48,810 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 13:29:48,810 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 13:29:48,810 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:29:48,810 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 13:29:48,811 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 13:29:48,811 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 13:29:48,811 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 13:29:48,812 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:29:48,812 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 13:29:48,812 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 13:29:48
+2025-08-26 13:29:48,812 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756195188
+2025-08-26 13:29:48,813 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:29:48,816 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 13:29:48,818 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 13:29:48,818 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 13:29:48,818 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 13:29:48,819 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 13:29:48,819 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 13:29:48,819 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 13:29:48,819 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 13:29:48,819 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 13:29:48,820 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 13:29:48,820 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 13:29:48,820 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 13:29:48,820 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 13:29:48,821 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 13:30:07,938 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:30:08,359 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 13:30:08,359 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 13:30:08,362 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756195208
+2025-08-26 13:30:08,362 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:30:08,363 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 13:30:08,363 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:30:08,363 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 13:30:08,363 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 13:30:08,364 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 13:30:08,364 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 13:30:08,364 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 13:30:08,364 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:30:08,365 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 13:30:08,365 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 13:30:08,365 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 13:30:08,366 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 13:30:08,366 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:30:08,366 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 13:30:08,366 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 13:30:08
+2025-08-26 13:30:08,367 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756195208
+2025-08-26 13:30:08,367 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:30:08,370 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 13:30:08,371 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 13:30:08,371 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 13:30:08,371 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 13:30:08,372 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 13:30:08,372 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 13:30:08,372 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 13:30:08,372 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 13:30:08,373 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 13:30:08,373 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 13:30:08,373 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 13:30:08,374 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 13:30:08,374 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 13:30:08,374 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions
+2025-08-26 13:30:30,239 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:30:39,053 - backend.services.enhanced_token_manager - INFO - Enhanced Token Manager initialized
+2025-08-26 13:30:39,508 - backend.services.enhanced_token_manager - ERROR - Token validation failed on profile: Invalid profile response
+2025-08-26 13:30:39,509 - backend.services.enhanced_token_manager - CRITICAL - CRITICAL: HANDLING TOKEN EXPIRY
+2025-08-26 13:30:39,511 - backend.services.enhanced_token_manager - INFO - Generated fresh login URL with timestamp: 1756195239
+2025-08-26 13:30:39,511 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:30:39,512 - backend.services.enhanced_token_manager - CRITICAL - TOKEN RECOVERY REQUIRED
+2025-08-26 13:30:39,512 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:30:39,512 - backend.services.enhanced_token_manager - CRITICAL - IMMEDIATE ACTIONS:
+2025-08-26 13:30:39,513 - backend.services.enhanced_token_manager - CRITICAL - 1. Open the login URL provided above
+2025-08-26 13:30:39,513 - backend.services.enhanced_token_manager - CRITICAL - 2. Complete Zerodha authentication (PIN + TOTP)
+2025-08-26 13:30:39,513 - backend.services.enhanced_token_manager - CRITICAL - 3. System will automatically detect and update token
+2025-08-26 13:30:39,514 - backend.services.enhanced_token_manager - CRITICAL - 4. All services will resume automatically
+2025-08-26 13:30:39,514 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:30:39,514 - backend.services.enhanced_token_manager - CRITICAL - ALTERNATIVE METHODS:
+2025-08-26 13:30:39,514 - backend.services.enhanced_token_manager - CRITICAL - • Visit: http://localhost:8000/api/v3/auth/login
+2025-08-26 13:30:39,515 - backend.services.enhanced_token_manager - CRITICAL - • Use the frontend authentication flow
+2025-08-26 13:30:39,515 - backend.services.enhanced_token_manager - CRITICAL - • Check logs for detailed error information
+2025-08-26 13:30:39,515 - backend.services.enhanced_token_manager - CRITICAL - 
+2025-08-26 13:30:39,515 - backend.services.enhanced_token_manager - CRITICAL - ESTIMATED RECOVERY TIME: 2-3 minutes
+2025-08-26 13:30:39,516 - backend.services.enhanced_token_manager - CRITICAL - STATUS CHECK: 2025-08-26 13:30:39
+2025-08-26 13:30:39,516 - backend.services.enhanced_token_manager - CRITICAL - LOGIN URL: https://kite.trade/connect/login?api_key=cdx1re46x98ibona&v=3&state=1756195239
+2025-08-26 13:30:39,516 - backend.services.enhanced_token_manager - CRITICAL - ================================================================================
+2025-08-26 13:30:39,519 - backend.services.enhanced_token_manager - INFO - Switching to offline mode...
+2025-08-26 13:30:39,521 - backend.services.enhanced_token_manager - INFO - Available services in offline mode:
+2025-08-26 13:30:39,521 - backend.services.enhanced_token_manager - INFO -   + ML Predictions
+2025-08-26 13:30:39,521 - backend.services.enhanced_token_manager - INFO -   + Alpha158 Factors
+2025-08-26 13:30:39,521 - backend.services.enhanced_token_manager - INFO -   + Volatility Forecasting
+2025-08-26 13:30:39,522 - backend.services.enhanced_token_manager - INFO -   + Market Regime Detection
+2025-08-26 13:30:39,522 - backend.services.enhanced_token_manager - INFO -   + Historical Data Analysis
+2025-08-26 13:30:39,522 - backend.services.enhanced_token_manager - INFO -   + Backtesting
+2025-08-26 13:30:39,522 - backend.services.enhanced_token_manager - INFO -   + Strategy Development
+2025-08-26 13:30:39,523 - backend.services.enhanced_token_manager - INFO - Unavailable services (require authentication):
+2025-08-26 13:30:39,523 - backend.services.enhanced_token_manager - INFO -   - Live Market Data
+2025-08-26 13:30:39,523 - backend.services.enhanced_token_manager - INFO -   - Order Placement
+2025-08-26 13:30:39,524 - backend.services.enhanced_token_manager - INFO -   - Portfolio Tracking
+2025-08-26 13:30:39,524 - backend.services.enhanced_token_manager - INFO -   - Real-time Positions

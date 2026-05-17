@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SimplAlgo WebSocket Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .container { max-width: 800px; margin: 0 auto; }
+        .status { padding: 10px; margin: 10px 0; border-radius: 5px; }
+        .connected { background-color: #d4edda; color: #155724; }
+        .disconnected { background-color: #f8d7da; color: #721c24; }
+        .data-stream { background-color: #f8f9fa; padding: 15px; margin: 10px 0; border: 1px solid #dee2e6; border-radius: 5px; max-height: 400px; overflow-y: auto; }
+        button { padding: 10px 15px; margin: 5px; background-color: #007bff; color: white; border: none; border-radius: 5px; cursor: pointer; }
+        button:disabled { background-color: #6c757d; cursor: not-allowed; }
+        .data-item { margin: 5px 0; padding: 5px; border-left: 3px solid #007bff; background-color: white; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 SimplAlgo WebSocket Test</h1>
+        <div id="status" class="status disconnected">Disconnected</div>
+        
+        <div>
+            <button id="connectBtn">Connect</button>
+            <button id="disconnectBtn" disabled>Disconnect</button>
+            <button id="subscribeMarketBtn" disabled>Subscribe to Market Data</button>
+            <button id="subscribeAllBtn" disabled>Subscribe to All Channels</button>
+        </div>
+        
+        <h3>Live Data Stream:</h3>
+        <div id="dataStream" class="data-stream">
+            <p>No data received yet...</p>
+        </div>
+    </div>
+
+    <script>
+        let ws = null;
+        let clientId = `test_client_${Date.now()}`;
+        
+        const statusDiv = document.getElementById('status');
+        const dataStreamDiv = document.getElementById('dataStream');
+        const connectBtn = document.getElementById('connectBtn');
+        const disconnectBtn = document.getElementById('disconnectBtn');
+        const subscribeMarketBtn = document.getElementById('subscribeMarketBtn');
+        const subscribeAllBtn = document.getElementById('subscribeAllBtn');
+        
+        function updateStatus(message, isConnected) {
+            statusDiv.textContent = message;
+            statusDiv.className = isConnected ? 'status connected' : 'status disconnected';
+            
+            connectBtn.disabled = isConnected;
+            disconnectBtn.disabled = !isConnected;
+            subscribeMarketBtn.disabled = !isConnected;
+            subscribeAllBtn.disabled = !isConnected;
+        }
+        
+        function addDataItem(channel, data) {
+            const item = document.createElement('div');
+            item.className = 'data-item';
+            item.innerHTML = `
+                <strong>[${new Date().toLocaleTimeString()}] ${channel}:</strong><br>
+                <pre>${JSON.stringify(data, null, 2)}</pre>
+            `;
+            
+            dataStreamDiv.insertBefore(item, dataStreamDiv.firstChild);
+            
+            // Keep only last 20 items
+            while (dataStreamDiv.children.length > 20) {
+                dataStreamDiv.removeChild(dataStreamDiv.lastChild);
+            }
+        }
+        
+        function connect() {
+            try {
+                ws = new WebSocket(`ws://localhost:8000/ws/live-data/${clientId}`);
+                
+                ws.onopen = () => {
+                    updateStatus(`Connected as ${clientId}`, true);
+                    addDataItem('System', { message: 'WebSocket connection established' });
+                };
+                
+                ws.onmessage = (event) => {
+                    try {
+                        const message = JSON.parse(event.data);
+                        addDataItem(message.channel || 'Unknown', message.data || message);
+                    } catch (error) {
+                        addDataItem('Error', { message: 'Failed to parse message', error: event.data });
+                    }
+                };
+                
+                ws.onclose = (event) => {
+                    updateStatus(`Disconnected (Code: ${event.code})`, false);
+                    addDataItem('System', { message: 'WebSocket connection closed', code: event.code });
+                };
+                
+                ws.onerror = (error) => {
+                    updateStatus('Connection Error', false);
+                    addDataItem('Error', { message: 'WebSocket error occurred' });
+                };
+                
+            } catch (error) {
+                updateStatus('Connection Failed', false);
+                addDataItem('Error', { message: 'Failed to establish connection', error: error.message });
+            }
+        }
+        
+        function disconnect() {
+            if (ws) {
+                ws.close(1000, 'Client disconnect');
+                ws = null;
+            }
+        }
+        
+        function subscribe(channels) {
+            if (ws && ws.readyState === WebSocket.OPEN) {
+                const message = {
+                    type: 'subscribe',
+                    channels: channels,
+                    timestamp: new Date().toISOString()
+                };
+                ws.send(JSON.stringify(message));
+                addDataItem('System', { message: `Subscribed to channels: ${channels.join(', ')}` });
+            }
+        }
+        
+        // Event listeners
+        connectBtn.addEventListener('click', connect);
+        disconnectBtn.addEventListener('click', disconnect);
+        subscribeMarketBtn.addEventListener('click', () => subscribe(['nifty_prices', 'banknifty_prices']));
+        subscribeAllBtn.addEventListener('click', () => subscribe([
+            'nifty_prices', 
+            'banknifty_prices', 
+            'portfolio_updates', 
+            'strategy_signals', 
+            'ml_predictions'
+        ]));
+        
+        // Initial state
+        updateStatus('Ready to connect', false);
+    </script>
+</body>
+</html>
